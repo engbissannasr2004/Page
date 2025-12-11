@@ -1,0 +1,223 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Robota" , sans-serif;
+    overflow-x: hidden;
+}
+
+:root{
+     --blue-color:#929292;
+    --black-color:#008cad;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color:#fff;
+} 
+.navbar-dark .navbar-brand {
+    color: #008cad;
+     /* color:#fff; */
+     font-size: 22px;
+
+}
+/* 
+audio {
+  display: none;
+} */
+
+/* #cad3d6 */
+.nav-link:hover {
+    color:#c59d78 !important;
+}
+
+.main-btn{
+   background-color:var(--black-color);
+   text-decoration: none;
+   border: none;
+}
+.main-btn1{
+   background-color:var(--black-color);
+   text-decoration: none;
+   border: none;
+}
+.main-btn2{
+   background-color: none;
+   text-decoration: none;
+   border-radius: 50%;
+   border: 1px solid #fff;
+}
+.main-btn:hover{
+ text-decoration: underline;
+ cursor: pointer; 
+   background-color:#c59d78;
+}
+.main-btn1:hover{
+   text-decoration: underline;
+    cursor: pointer; 
+    background-color:#c59d78;
+}
+.main-btn2:hover{
+text-decoration: underline;
+ cursor: pointer; 
+}
+
+
+ 
+@media (max-width: 1200px) {
+  .navbar-nav .nav-link {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+}
+  .hero-content .title .fs-60{
+    font-size:55px;
+ } 
+
+ @media (max-width: 992px) {
+   .hero-content .title .fs-60{ 
+    font-size: 30px; /* أصغر شوية على الشاشات المتوسطة */
+  }
+  .hero-content .section1{
+    text-align: center;
+  }
+}
+
+/* للشاشات الصغيرة جدًا مثل الموبايل */
+@media (max-width: 576px) {
+   .hero-content .title .fs-60{ 
+    font-size: 25px; /* أصغر حجم على الهواتف */
+  }
+ .hero-content .parg{
+    font-size: 15px;
+ }
+  .main-btn1{
+   padding: 7px;
+   font-size: 15px;
+ }
+ .main-btn2{
+   padding: 7px;
+   font-size: 15px;
+ } 
+}
+.parg{
+    font-size: 19px;
+}
+
+/* #997a61 */
+ .custom-navbar {
+    background-color:rgba(0, 0, 0, 0.28);
+    /* background-color:rgba(137, 134, 134, 0.3); */
+    backdrop-filter: blur(6px);
+    padding: 10px 20px;
+    border-radius: 50px;
+    position: relative;
+    z-index: 9999;  
+    /* اعلى اشي */
+ }
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1); /* يجعل الأيقونة بيضاء */
+}
+
+/* 
+.nav::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(65, 64, 64, 0.55); 
+
+} */
+/* الخلفية فيديو */
+ /* position: fixed; */
+ /* لو البوزشن فكسد 
+ هذا يجعل الفيديو ثابت فوق كل الصفحة
+فـ مهما تنزلين بالسكرول، الفيديو لا يتحرك. */
+
+/* object-fit: cover; → يجعل الفيديو يغطي كامل القسم بدون تشويه أو ظهور فراغات. */
+
+.hero{
+     position: relative;
+    /* يتمدد مع المحتوى */
+    overflow: hidden;
+}
+.hero-content{
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+
+}
+
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:100%; 
+    background: rgba(74, 72, 72, 0.5); 
+      /* background: rgba(45, 44, 44, 0.5);  */
+    /* background: rgba(56, 54, 54, 0.55);  */
+    /* /* z-index: -2; */
+}
+.form{
+  /* background-color:rgba(137, 134, 134, 0.3); */
+  background-color:rgba(0, 0, 0, 0.26);
+  border-radius: 8%;
+  padding-bottom: 30px;
+}
+.in{
+    background-color: rgba(137, 134, 134, 0.3);
+    color:#fff;
+}
+.on{
+  color: #008cad;
+
+}
+.in option{
+  color:#008cad;
+  background-color: #fff;
+}
+
+/* ----- ANIMATIONS ----- */
+.fade-in {
+    animation: fadeIn 1.2s ease forwards;
+    opacity: 0;
+}
+
+.slide-up {
+    animation: slideUp 1.2s ease forwards;
+    opacity: 0;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+
+
+
+
